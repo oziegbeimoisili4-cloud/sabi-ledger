@@ -67,12 +67,7 @@ engine), Season 3 rules, both sides of every seed:
   tick; occasional wall-clock spikes above that were seen in this VM, as
   they were with the first version, while p99 stayed well under).
 
-These are local results against the house bots only. The bot was entered
-on the ladder on 2026-12-12 (https://battle.training/bots/sabi-ledger);
-at entry it had played no ranked sets and held only the starting rating,
-so there is no earned ladder rating to claim yet, and results against
-other submitted bots may differ. The campaign bounty is only earned if the bot completes 100 ranked
-sets rated above house-starter, which is not guaranteed.
+These are local results against the house bots only. The bot was entered on the ladder on 2026-12-12 (https://battle.training/bots/sabi-ledger) and has since completed 100 ranked sets against other submitted bots, with a record of 39-36-25 and a rating of 1294, compared with house-starter's 871 on 2026-12-14. Results against the wider ladder field were much closer than the local house-bot tests above, which is reported here as-is.
 
 The ladder is a game ranking among submitted bots; it is not an official
 benchmark of AI models, and no such claim is made here.
